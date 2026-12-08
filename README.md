@@ -114,5 +114,5 @@
 
 <div align="center">
 ✨ Thanks for visiting my profile! Have a great day! ✨  
-© 2025 Sudeep Tharu
+© 2026 Sudeep Tharu
 </div>
